@@ -1,0 +1,146 @@
+<!--for signup-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <title>Sign Up</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #9ca3ac;
+           font-family: 'Poppins', sans-serif;
+
+
+        }
+
+        .signup-box {
+            background: #d6c8c8;
+            padding: 30px;
+            width: 350px;
+            border: 1px solid rgb(50, 73, 88);
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        .signup-box h2 {
+            width: 100%;
+            padding: 12px;
+            background: aqua;
+            border: 1px solid rgb(74, 140, 176);
+            border-radius: 8px;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            text-align: center;
+            transition: background 0.3s ease-in-out;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            outline: none;
+            font-size: 16px;
+            transition: 0.2s;
+        }
+
+        .input-group input:focus {
+            border-color: #4facfe;
+            box-shadow: 0 0 5px rgba(79, 172, 254, 0.5);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4facfe;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s ease-in-out;
+        }
+
+        button:hover {
+            background: #0078ff;
+        }
+
+        .login-text {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .login-text a {
+            text-decoration: none;
+            color: #4facfe;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                font-size: 28px;
+                padding: 30px 10px;
+            }
+
+            .signup-box {
+                min-height: 300px;
+                padding: 15px;
+            }
+
+            .input-group input {
+                max-width: 90%;
+                padding: 15px;
+            }
+
+            .signup-box h2 {
+                max-width: 90%;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="signup-box">
+        <div id="id1">
+            <h2>Sign Up</h2>
+        </div>
+        <form onsubmit="redirectToHome(event)">
+            <div class="input-group">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Password" required>
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Confirm Password" required>
+            </div>
+               <button type="submit">Create Account</button>
+            <p class="login-text">Already have an account? <a href="login.html">Login</a></p>
+        </form>
+    </div>
+</body>
+<script src="./script.js"></script>
+  <!--<script>
+    function redirectToHome(event) {
+      event.preventDefault(); // Stop real form submission
+      window.location.href = "home.html"; // Redirect
+    }
+  </script> -->
+</html>

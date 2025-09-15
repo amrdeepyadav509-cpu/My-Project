@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="main.css">
+    <title>Quiz Website</title>
+</head>
+<body>
+   <div class="quiz-container">
+  <h1>JavaScript Quiz</h1>
+  <form id="quiz-form">
+<div class="question">
+  <p>1. Which company developed JavaScript?</p>
+  <label><input type="radio" name="q1" value="A"> A) Microsoft</label>
+  <label><input type="radio" name="q1" value="B"> B) Netscape</label>
+  <label><input type="radio" name="q1" value="C"> C) Sun Microsystems</label>
+  <label><input type="radio" name="q1" value="D"> D) Oracle</label>
+</div>
+
+<div class="question">
+  <p>2. Which of the following is the correct way to write a comment in JavaScript?</p>
+  <label><input type="radio" name="q2" value="A"> A) &lt;!-- This is a comment --&gt;</label>
+  <label><input type="radio" name="q2" value="B"> B) # This is a comment</label>
+  <label><input type="radio" name="q2" value="C"> C) // This is a comment</label>
+  <label><input type="radio" name="q2" value="D"> D) \* This is a comment *</label>
+</div>
+
+<div class="question">
+  <p>3. Inside which HTML element do we put JavaScript code?</p>
+  <label><input type="radio" name="q3" value="A"> A) &lt;js&gt;</label>
+  <label><input type="radio" name="q3" value="B"> B) &lt;scripting&gt;</label>
+  <label><input type="radio" name="q3" value="C"> C) &lt;script&gt;</label>
+  <label><input type="radio" name="q3" value="D"> D) &lt;javascript&gt;</label>
+</div>
+
+<div class="question">
+  <p>4. Which of the following is NOT a JavaScript data type?</p>
+  <label><input type="radio" name="q4" value="A"> A) String</label>
+  <label><input type="radio" name="q4" value="B"> B) Number</label>
+  <label><input type="radio" name="q4" value="C"> C) Boolean</label>
+  <label><input type="radio" name="q4" value="D"> D) Character</label>
+</div>
+
+<div class="question">
+  <p>5. What is the correct syntax to print "Hello World" in the console?</p>
+  <label><input type="radio" name="q5" value="A"> A) print("Hello World")</label>
+  <label><input type="radio" name="q5" value="B"> B) console.print("Hello World")</label>
+  <label><input type="radio" name="q5" value="C"> C) log.console("Hello World")</label>
+  <label><input type="radio" name="q5" value="D"> D) console.log("Hello World")</label>
+</div>
+
+<div class="question">
+  <p>6. Which operator is used to assign a value to a variable?</p>
+  <label><input type="radio" name="q6" value="A"> A) =</label>
+  <label><input type="radio" name="q6" value="B"> B) ==</label>
+  <label><input type="radio" name="q6" value="C"> C) ===</label>
+  <label><input type="radio" name="q6" value="D"> D) :=</label>
+</div>
+
+<div class="question">
+  <p>7. Which function is used to convert a string to an integer?</p>
+  <label><input type="radio" name="q7" value="A"> A) parseInt()</label>
+  <label><input type="radio" name="q7" value="B"> B) int()</label>
+  <label><input type="radio" name="q7" value="C"> C) stringToInt()</label>
+  <label><input type="radio" name="q7" value="D"> D) Number.parseString()</label>
+</div>
+
+<div class="question">
+  <p>8. What is the output of typeof null in JavaScript?</p>
+  <label><input type="radio" name="q8" value="A"> A) "object"</label>
+  <label><input type="radio" name="q8" value="B"> B) "null"</label>
+  <label><input type="radio" name="q8" value="C"> C) "undefined"</label>
+  <label><input type="radio" name="q8" value="D"> D) "boolean"</label>
+</div>
+
+<div class="question">
+  <p>9. Which symbol is used for single-line comments?</p>
+  <label><input type="radio" name="q9" value="A"> A) </label>
+  <label><input type="radio" name="q9" value="B"> B) </label>
+  <label><input type="radio" name="q9" value="C"> C) </label>
+  <label><input type="radio" name="q9" value="D"> D) </label>
+</div>
+
+<div class="question">
+  <p>10. Which method adds a new element to the end of an array?</p>
+  <label><input type="radio" name="q10" value="A"> A) push()</label>
+  <label><input type="radio" name="q10" value="B"> B) pop()</label>
+  <label><input type="radio" name="q10" value="C"> C) shift()</label>
+  <label><input type="radio" name="q10" value="D"> D) unshift()</label>
+</div>
+
+<div class="question">
+  <p>11. Which keyword declares a block-scoped variable?</p>
+  <label><input type="radio" name="q11" value="A"> A) var</label>
+  <label><input type="radio" name="q11" value="B"> B) let</label>
+  <label><input type="radio" name="q11" value="C"> C) const</label>
+  <label><input type="radio" name="q11" value="D"> D) both B and C</label>
+</div>
+
+<div class="question">
+  <p>12. Which of these methods is used to select an element by its ID?</p>
+  <label><input type="radio" name="q12" value="A"> A) getElementsByClassName()</label>
+  <label><input type="radio" name="q12" value="B"> B) querySelectorAll()</label>
+  <label><input type="radio" name="q12" value="C"> C) getElementById()</label>
+  <label><input type="radio" name="q12" value="D"> D) querySelector("#id")</label>
+</div>
+
+<div class="question">
+  <p>13. Which event occurs when the user clicks on an HTML element?</p>
+  <label><input type="radio" name="q13" value="A"> A) onchange</label>
+  <label><input type="radio" name="q13" value="B"> B) onmouseover</label>
+  <label><input type="radio" name="q13" value="C"> C) onclick</label>
+  <label><input type="radio" name="q13" value="D"> D) onsubmit</label>
+</div>
+
+<div class="question">
+  <p>14. What is the result of "5" + 2 in JavaScript?</p>
+  <label><input type="radio" name="q14" value="A"> A) 7</label>
+  <label><input type="radio" name="q14" value="B"> B) 52</label>
+  <label><input type="radio" name="q14" value="C"> C) NaN</label>
+  <label><input type="radio" name="q14" value="D"> D) Error</label>
+</div>
+
+<div class="question">
+  <p>15. Which method removes the last element from an array?</p>
+  <label><input type="radio" name="q15" value="A"> A) shift()</label>
+  <label><input type="radio" name="q15" value="B"> B) pop()</label>
+  <label><input type="radio" name="q15" value="C"> C) splice()</label>
+  <label><input type="radio" name="q15" value="D"> D) delete()</label>
+</div>
+
+<div class="question">
+  <p>16. What is the default value of a variable declared but not initialized?</p>
+  <label><input type="radio" name="q16" value="A"> A) 0</label>
+  <label><input type="radio" name="q16" value="B"> B) null</label>
+  <label><input type="radio" name="q16" value="C"> C) undefined</label>
+  <label><input type="radio" name="q16" value="D"> D) false</label>
+</div>
+
+<div class="question">
+  <p>17. Which loop executes at least once, even if the condition is false?</p>
+  <label><input type="radio" name="q17" value="A"> A) for</label>
+  <label><input type="radio" name="q17" value="B"> B) while</label>
+  <label><input type="radio" name="q17" value="C"> C) do...while</label>
+  <label><input type="radio" name="q17" value="D"> D) forEach</label>
+</div>
+
+<div class="question">
+  <p>18. Which operator is used to compare both value and type?</p>
+  <label><input type="radio" name="q18" value="A"> A) =</label>
+  <label><input type="radio" name="q18" value="B"> B) ==</label>
+  <label><input type="radio" name="q18" value="C"> C) ===</label>
+  <label><input type="radio" name="q18" value="D"> D) !=</label>
+</div>
+
+<div class="question">
+  <p>19. Which of the following defines an arrow function?</p>
+  <label><input type="radio" name="q19" value="A"> A) function() =&gt; {}</label>
+  <label><input type="radio" name="q19" value="B"> B) () =&gt; {}</label>
+  <label><input type="radio" name="q19" value="C"> C) =&gt; function() {}</label>
+  <label><input type="radio" name="q19" value="D"> D) func =&gt;</label>
+</div>
+
+<div class="question">
+  <p>20. Which keyword stops the execution of a loop?</p>
+  <label><input type="radio" name="q20" value="A"> A) exit</label>
+  <label><input type="radio" name="q20" value="B"> B) break</label>
+  <label><input type="radio" name="q20" value="C"> C) continue</label>
+  <label><input type="radio" name="q20" value="D"> D) stop</label>
+</div>
+
+
+    <button type="button" onclick="submitQuiz()">Submit</button>
+  </form>
+
+  <div id="result" class="result"></div>
+</div>
+  
+    <script src="script.js"></script>
+</body>
+</html>
